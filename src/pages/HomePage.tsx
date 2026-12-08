@@ -7,6 +7,7 @@ import TeamTiltSpecimens from "@/components/sections/team/TeamTiltSpecimens";
 import CtaHorizonSplit from "@/components/sections/statement/CtaHorizonSplit";
 import TerrainDotStage from "@/components/kit/TerrainDotStage";
 import LoaderCrosshairLock from "@/components/loaders/LoaderCrosshairLock";
+import { FEMALE_AVATAR_SILHOUETTE, MALE_AVATAR_SILHOUETTE } from "@/utils/teamAvatars";
 
 export default function HomePage() {
   return (
@@ -240,37 +241,37 @@ export default function HomePage() {
               name: "Elisha Thomas Mwakalambile",
               role: "CEO & Founder",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/engineering-create-ideas-occupation-professional-concept_53876-120830.jpg"
+              imageSrc: MALE_AVATAR_SILHOUETTE
             },
             {
               name: "Markson Fanuel",
               role: "Co-Founder & CTO",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/computer-scientists-data-center-use-mockup-tablet-inspecting-server-rigs_482257-120241.jpg"
+              imageSrc: MALE_AVATAR_SILHOUETTE
             },
             {
               name: "Miss Pristine Fulgence",
               role: "Chief Operating Officer",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/engineer-servicing-server-clusters_482257-91232.jpg"
+              imageSrc: FEMALE_AVATAR_SILHOUETTE
             },
             {
               name: "Leah Price",
               role: "Head of Cyber Security",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/futuristic-technology-concept_23-2151908073.jpg"
+              imageSrc: FEMALE_AVATAR_SILHOUETTE
             },
             {
               name: "Ethan Murphy",
               role: "Robotics Integration Lead",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/industrial-engineer-operating-cnc-machine-using-digital-tablet-factory_637285-4174.jpg"
+              imageSrc: MALE_AVATAR_SILHOUETTE
             },
             {
               name: "Natalie Kelly",
               role: "UAV Systems Specialist",
               meta: "Tanzania",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-man-controls-drone-dawn-sun-volcano-batur-bali-indonesia_72229-955.jpg"
+              imageSrc: FEMALE_AVATAR_SILHOUETTE
             }
           ]}
         />
