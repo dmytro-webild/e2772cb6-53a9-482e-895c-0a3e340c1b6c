@@ -7,6 +7,7 @@ import CornerTicks from "@/components/kit/CornerTicks";
 import ScrambleLabel from "@/components/kit/ScrambleLabel";
 import DepthTiltCard from "@/components/library/effects/DepthTiltCard";
 import { MotionMedia } from "@/components/kit/Media";
+import { FEMALE_AVATAR_SILHOUETTE, MALE_AVATAR_SILHOUETTE } from "@/utils/teamAvatars";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -21,12 +22,10 @@ type TeamTiltSpecimensProps = {
   className?: string;
 };
 
-const photo = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&w=800`;
-
 const defaultItems: Member[] = [
-  { name: "Grace Tan", role: "Research lead", meta: "Stockholm", imageSrc: photo(15780884) },
-  { name: "Daniel Okafor", role: "Machine learning engineer", meta: "Lagos", imageSrc: photo(12311564) },
-  { name: "Mara Voss", role: "Data scientist", meta: "Berlin", imageSrc: photo(3851165) },
+  { name: "Grace Tan", role: "Research lead", meta: "Stockholm", imageSrc: FEMALE_AVATAR_SILHOUETTE },
+  { name: "Daniel Okafor", role: "Machine learning engineer", meta: "Lagos", imageSrc: MALE_AVATAR_SILHOUETTE },
+  { name: "Mara Voss", role: "Data scientist", meta: "Berlin", imageSrc: FEMALE_AVATAR_SILHOUETTE },
 ];
 
 const Specimen = ({ item, index, reduce }: { item: Member; index: number; reduce: boolean }) => {
