@@ -1,0 +1,11 @@
+src/components/Layout.tsx
+src/components/navbars/NavbarHudCorners.tsx
+src/components/sections/about/AboutSurveyNote.tsx
+src/components/sections/features/ServicesStackedChannels.tsx
+src/components/sections/footer/FooterHorizonMark.tsx
+src/components/sections/gallery/GallerySurveyStack.tsx
+src/components/sections/hero/HeroSplitHorizon.tsx
+src/components/sections/pricing/PricingSpecSheet.tsx
+src/components/sections/statement/CtaHorizonSplit.tsx
+src/components/sections/team/TeamTiltSpecimens.tsx
+src/pages/HomePage.tsx
