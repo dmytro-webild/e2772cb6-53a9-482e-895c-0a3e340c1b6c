@@ -53,8 +53,8 @@ export default function HomePage() {
           label="Our Mission"
           title="Architecting the 4IR blueprint across East Africa"
           description="We serve as the technical layer for corporations and state agencies building safer, automated, and hyper-connected networks across Tanzania and East Africa."
-          imageSrc="https://img.b2bpic.net/free-photo/technician-working-high-tech-server-hub-analyzing-data-tablet_482257-129710.jpg"
-          imageAlt="Technician working in high tech server hub analyzing data on tablet"
+          imageSrc="https://img.b2bpic.net/free-photo/shareholders-meet-with-solar-panels-plant-managers-ask-technical-questions_482257-119331.jpg"
+          imageAlt="Shareholders meet with solar panels plant managers to ask technical questions"
           meta="TZ / 4IR Grid / 2026"
           items={[
             {
@@ -128,22 +128,22 @@ export default function HomePage() {
               title: "UAV Power Grid Thermal Inspection",
               category: "Drone UAV",
               meta: "S 6.7924 / E 39.2083",
-              imageSrc: "https://img.b2bpic.net/free-photo/sunset_53876-14429.jpg",
-              imageAlt: "Sunset"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-view-flying-drone_1268-20573.jpg",
+              imageAlt: "Close view of a flying drone"
             },
             {
               title: "Enterprise Cyber Threat Radar Node",
               category: "Cyber Security",
               meta: "Dar es Salaam Hub",
-              imageSrc: "https://img.b2bpic.net/free-photo/server-check-using-green-screen-tablet_482257-75447.jpg",
-              imageAlt: "Server check using green screen tablet"
+              imageSrc: "https://img.b2bpic.net/free-vector/big-data-blue-wave-visualization-futuristic-infographic-information-aesthetic-design-visual-data-complexity-complex-business-chart-analytics-social-network-representation-abstract-data-graph_1217-6234.jpg",
+              imageAlt: "Big data blue wave visualization Futuristic infographic Information aesthetic design Visual data complexity Complex busi"
             },
             {
               title: "Autonomous Port Container Tracking",
               category: "AI Robotics",
               meta: "S 6.8241 / E 39.2885",
-              imageSrc: "https://img.b2bpic.net/free-photo/delivery-robot-futuristic-environment_23-2151189242.jpg",
-              imageAlt: "Delivery robot in futuristic environment"
+              imageSrc: "https://img.b2bpic.net/free-photo/technological-futuristic-holograms-logistics-means-transport_23-2151663054.jpg",
+              imageAlt: "Technological and futuristic holograms for logistics means of transport"
             },
             {
               title: "Industrial Plant Robotics Telemetry",
@@ -156,8 +156,8 @@ export default function HomePage() {
               title: "Agriculture Aerial Survey Matrix",
               category: "Aerial Survey",
               meta: "Arusha Sector",
-              imageSrc: "https://img.b2bpic.net/free-photo/drone-flying_1048-3494.jpg",
-              imageAlt: "woman holding a small drone"
+              imageSrc: "https://img.b2bpic.net/free-photo/drone-quad-copter-with-high-resolution-digital-camera-green-corn-field_146671-19056.jpg",
+              imageAlt: "Drone quad copter with high resolution digital camera on green corn field"
             }
           ]}
         />
