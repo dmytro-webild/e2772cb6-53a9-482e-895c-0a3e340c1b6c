@@ -3,6 +3,7 @@ import { motion, useReducedMotion, useScroll, useTransform, type MotionStyle } f
 import CornerTicks from "@/components/kit/CornerTicks";
 import ScrambleLabel from "@/components/kit/ScrambleLabel";
 import { useKitMotion } from "@/components/kit/kitMotion";
+import PredictiveArcBackground from "@/components/backgrounds/PredictiveArcBackground";
 
 type Button = { text: string; href: string };
 
@@ -103,6 +104,7 @@ const HeroSplitHorizon = ({
   return (
     <section ref={ref} aria-label={ariaLabel ?? "Intro"} data-scene className={`relative h-[160svh] overflow-x-clip text-foreground ${className ?? ""}`}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
+        <PredictiveArcBackground className="absolute inset-0 z-0 text-accent" />
         {beacon && (
           <motion.div style={{ opacity: fallOpacity }} aria-hidden="true" className="pointer-events-none absolute inset-0">
             <motion.div

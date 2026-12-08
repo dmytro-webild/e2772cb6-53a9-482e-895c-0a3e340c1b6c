@@ -249,7 +249,7 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/computer-scientists-data-center-use-mockup-tablet-inspecting-server-rigs_482257-120241.jpg"
             },
             {
-              name: "Connor Coleman",
+              name: "Miss Pristine Fulgence",
               role: "Chief Operating Officer",
               meta: "Tanzania",
               imageSrc: "https://img.b2bpic.net/free-photo/engineer-servicing-server-clusters_482257-91232.jpg"
